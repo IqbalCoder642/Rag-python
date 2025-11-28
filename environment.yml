@@ -1,0 +1,14 @@
+name: opencv-face-recognition
+channels:
+- conda-forge
+- defaults
+dependencies:
+- python=3.10
+- opencv
+- numpy
+- streamlit
+- pillow
+- pip
+- pip:
+- face-recognition
+- cmake
